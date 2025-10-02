@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+ <style>
+    header{
+        width: 100%;
+        height:7vh;
+        background-color: rgb(105, 88, 66);
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    #icon{
+        display: flex;
+        gap:20px
+    }
+#free{
+    background-color: rgb(113, 113, 6);
+    color: white;
+    transition: all 2s ;
+}
+#free:hover{
+    border:1px solid yellow;
+    background-color: white;
+    color: black;
+}
+nav{
+    width: 100%;
+}
+.carousel-item{
+    height: 80vh;
+}
+.carousel-item >img{
+    height:100%
+}
+#home{
+    color: rgb(83, 83, 3) !important;
+}
+#menu .nav-link{
+    color: black !important;
+    font-weight: 500;
+    transition: all 0.5s;
+}
+#menu .nav-link:hover{
+    color: rgb(83, 83, 3) !important;
+    font-weight: 600;
+    text-transform: capitalize;
+    border-bottom: 2px solid rgb(83, 83, 3);
+}
+.custom-overlay{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+}
+.custom-overlay button{
+    background-color: black;
+    color: yellow;
+    transition: all 1s;
+    padding: 10px 20px;
+}
+.custom-overlay button:hover{
+    background-color: yellow;
+    color: black;
+    border: #000 1px solid;
+}
+.cover{
+position: absolute; 
+top: 0%;
+width: 0%;
+height: 0%;
+background-color: yellow;
+opacity: 0;
+}
+.parent{
+transition: all 5s linear;
+}
+.parent:hover .cover{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #f8b600;
+opacity: 0.7;
+    z-index: 1;
+    text-align: center;
+}
+ </style>  
+</head>
+  <body>
+   <header class="shadow">
+    <div id="icon">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-google"></i>
+        <i class="fa-brands fa-instagram"></i>
+    </div>
+    <div id="button">
+        <button type="button">English</button>
+        <button type="button" id="free">Free quote</button>
+    </div>
+   </header>
+   <nav class="navbar navbar-expand-lg shadow bg-body-tertiary width-100 position-sticky top-0 z-2" >
+  <div class="container">
+    <a class="navbar-brand" href="#">Builder</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0" id="menu">
+        <li class="nav-item">
+          <a class="nav-link active " style="color: rgb(83,83,3) !important;" id="home" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Blog</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">pages</a>
+        </li>
+        <li class="nav-item ">
+          <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            services
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " >contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="10000">
+      <img src="img/slider1.avif" class="d-block w-100" alt="...">
+      <div class="custom-overlay">
+        <h2>Build! your <span style="background-color: yellow ;color: #000;">Dream</span></h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In, dolor repellat. Tempore aperiam qui nostrum facilis consectetur possimus dicta minus, explicabo beatae distinctio! Aperiam sunt eius aut pariatur commodi ex!</p>
+        <button type="button">Discover Now</button>
+  </div>
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="img/slider2.avif" class="d-block w-100" alt="...">
+       <div class="custom-overlay">
+        <h2>Build! your <span style="background-color: yellow ;color: #000;">Dream</span></h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In, dolor repellat. Tempore aperiam qui nostrum facilis consectetur possimus dicta minus, explicabo beatae distinctio! Aperiam sunt eius aut pariatur commodi ex!</p>
+        <button type="button">Discover Now</button>
+  </div>
+    </div>
+    <div class="carousel-item">
+      <img src="img/slider3.avif" class="d-block w-100" alt="...">
+       <div class="custom-overlay">
+        <h2>Build! your <span style="background-color: yellow ;color: #000;">Dream</span></h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In, dolor repellat. Tempore aperiam qui nostrum facilis consectetur possimus dicta minus, explicabo beatae distinctio! Aperiam sunt eius aut pariatur commodi ex!</p>
+        <button type="button">Discover Now</button>
+  </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<h2 class="bg-info my-5 d-flex align-items-center justify-content-center">Our Offered Services</h2>
+<p class="text-center">  Lorem ipsum dolor sit amet, consecteturadipis icing elit,</p>
+<div class="container d-flex justify-content-around align-items-center flex-wrap gap-4 my-5">
+    <div class="card" style="width: 18rem;">
+  <img src="img/services1.avif" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Building Drawing</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="img/services2.avif" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Painting construction</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+   
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="img/services3.avif" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Repairing Contruction</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+   
+  </div>
+</div>
+</div>
+<h2 class="bg-info my-5 d-flex align-items-center justify-content-center">our Latest Projects</h2>
+<p class="text-center">  Lorem ipsum dolor sit amet, consecteturadipis icing elit,</p>
+<div class="container d-flex align-items-center justify-content-center gap-3 flex-wrap">
+<div class="position-relative parent">
+    <img src="img/project1.avif" alt="" style="width: 400px; height: 200px;">
+    <div class="cover">
+      <h2>Alex Complex for Residence</h2>
+       <p>LCD screens are uniquely modern in style, and the liquid crystals that make them work have allowed humanity to create slimmer.</p>
+    </div>
+</div>
+<div class="position-relative  parent">
+    <img src="img/project2.avif" alt="" style="width: 400px; height: 200px;;">
+    <div class="cover">
+      <h2>Alex Complex for Residence</h2>
+       <p>LCD screens are uniquely modern in style, and the liquid crystals that make them work have allowed humanity to create slimmer.</p>
+    </div>
+</div>
+<div class="position-relative parent">
+    <img src="img/project3.avif" alt="" style="width: 400px; height: 200px;">
+    <div class="cover">
+      <h2>Alex Complex for Residence</h2>
+       <p>LCD screens are uniquely modern in style, and the liquid crystals that make them work have allowed humanity to create slimmer.</p>
+    </div>
+</div>
+<div class="position-relative parent">
+    <img src="img/project1.avif" alt="" style="width: 400px; height: 200px;">
+    <div class="cover">
+      <h2>Alex Complex for Residence</h2>
+       <p>LCD screens are uniquely modern in style, and the liquid crystals that make them work have allowed humanity to create slimmer.</p>
+    </div>
+</div>
+<div class="position-relative parent">
+    <img src="img/project2.avif" alt="" style="width: 400px; height: 200px;"> 
+    <div class="cover">
+      <h2>Alex Complex for Residence</h2>
+       <p>LCD screens are uniquely modern in style, and the liquid crystals that make them work have allowed humanity to create slimmer.</p>
+    </div>
+</div>
+<div class="position-relative parent">
+    <img src="img/project3.avif" alt=""   style="width: 400px; height: 200px;">
+    <div class="cover">
+      <h2>Alex Complex for Residence</h2>
+       <p>LCD screens are uniquely modern in style, and the liquid crystals that make them work have allowed humanity to create slimmer.</p>
+    </div>
+</div>
+</div>
+<footer class="footer bg-dark text-light pt-5 pb-3 mt-5">
+  <div class="container">
+    <div class="row">
+    
+      <div class="col-md-4">
+        <h5>About Us</h5>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore dolore magna aliqua.</p>
+      </div>>
+      <div class="col-md-4">
+        <h5>Contact Us</h5>
+        <p>56/8, Santa Monica boulevard, Los angeles,<br>California, United States of America</p>
+        <p class="text-warning">012-6532-568-9746</p>
+        <p class="text-warning">012-6532-568-9746</p>
+      </div>
+      <div class="col-md-4">
+        <h5>Newsletter</h5>
+        <p>You can trust us. We only send promo offers, not a single spam.</p>
+        <form class="d-flex">
+          <input type="email" class="form-control rounded-0" placeholder="Your email address">
+          <button class="btn btn-warning rounded-0" type="submit">→</button>
+        </form>
+      </div>
+
+    </div>
+
+    <hr class="bg-light">
+
+    <div class="d-flex justify-content-between align-items-center">
+      <p class="mb-0">&copy; 2025 All rights reserved | This template is made with ❤ by Colorlib</p>
+      <div>
+        <a href="#" class="text-light me-3"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-light me-3"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="text-light me-3"><i class="fab fa-dribbble"></i></a>
+        <a href="#" class="text-light"><i class="fab fa-behance"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
